@@ -1,0 +1,33 @@
+{
+ "name": "Krathong",
+ "slug": "Krathong",
+ "native": "กระทง",
+ "version": "0.100",
+ "cat": "script",
+ "title": "Brush script",
+ "insp": "Pacifico, Lobster, Sriracha, Pattaya",
+ "bases": {
+  "lao": "lao-looped",
+  "thai": "thai-looped",
+  "khmer": "khmer",
+  "latin": "latin"
+ },
+ "recipe": [
+  {
+   "op": "wobble",
+   "amp": 4,
+   "wave": 320
+  },
+  {
+   "op": "nib",
+   "shape": "ellipse",
+   "w": 125,
+   "h": 55,
+   "angle": 30
+  },
+  {
+   "op": "shear",
+   "deg": 10
+  }
+ ]
+}
