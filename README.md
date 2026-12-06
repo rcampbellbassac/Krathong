@@ -1,6 +1,6 @@
 # Krathong กระทง
 
-**A free script display font for Lao, Thai, Khmer and English.** Free and open source under the [SIL Open Font License 1.1](OFL.txt). **Status: beta (version 0.100).**
+**A free script display font for Lao, Thai, Khmer and English.** Free and open source under the [SIL Open Font License 1.1](OFL.txt). **Status: beta (version 0.110).**
 
 [Try it online](https://rcampbellbassac.github.io/Krathong/) · [Download](https://github.com/rcampbellbassac/Krathong/releases/latest/download/Krathong.zip) · [ລາວ](#ລາວ) · [ไทย](#ไทย) · [ខ្មែរ](#ខ្មែរ)
 
@@ -26,7 +26,7 @@ For websites, use the WOFF2 file.
 
 ## License and credits
 
-Designed by Robert Martin Campbell. Letters derived from Noto Sans Lao, Noto Sans Thai, Noto Sans Khmer and Noto Sans by the Noto Project Authors. Free to use, share and change under the SIL Open Font License 1.1, including for commercial work. See [FONTLOG.txt](FONTLOG.txt).
+Designed by Robert Martin Campbell. Letters derived from Noto Sans Lao Looped, Noto Sans Thai Looped, Noto Sans Khmer and Noto Sans by the Noto Project Authors. Free to use, share and change under the SIL Open Font License 1.1, including for commercial work. See [FONTLOG.txt](FONTLOG.txt).
 
 ---
 
@@ -34,9 +34,9 @@ Designed by Robert Martin Campbell. Letters derived from Noto Sans Lao, Noto San
 
 **ຟອນພາດຫົວແບບອັກສອນລາຍມື (Script) ຟຣີ ສຳລັບພາສາລາວ, ໄທ, ຂະເໝນ ແລະ ອັງກິດ.**
 
-ຊື່ Krathong (กระทง) ໝາຍເຖິງກະທົງໃນບຸນລອຍກະທົງ ເປັນອັກສອນລາຍຟອຍທີ່ໃຫ້ຄວາມຮູ້ສຶກມ່ວນຊື່ນໃນງານບຸນ. ຕົວອັກສອນຖືກວາດດ້ວຍການຈຳລອງຟອຍທາສີບົນໂຄງສ້າງຟອນ Noto ແບບບາງ ໂດຍໄດ້ແຮງບັນດານໃຈຈາກ Pacifico, Lobster, Sriracha ແລະ Pattaya.
+ຊື່ Krathong (กระทง) ໝາຍເຖິງກະທົງໃນບຸນລອຍກະທົງ ເປັນອັກສອນລາຍພູ່ກັນທີ່ໃຫ້ຄວາມຮູ້ສຶກມ່ວນຊື່ນໃນງານບຸນ. ຕົວອັກສອນຖືກແຕ້ມດ້ວຍການຈຳລອງພູ່ກັນເທິງໂຄງສ້າງຟອນ Noto ແບບບາງ ໂດຍໄດ້ແຮງບັນດານໃຈຈາກ Pacifico, Lobster, Sriracha ແລະ Pattaya.
 
-> ຟອນນີ້ຍັງຢູ່ໃນລຸ້ນທົດລອງ ໂດຍສ້າງຈາກຟອນ Noto ດ້ວຍການຈຳລອງລາຍເສັ້ນປາກກາ ຫຼື ຟອຍທາສີ ຕົວອັກສອນບາງຕົວຈຶ່ງຍັງຕ້ອງປັບແຕ່ງເພີ່ມເຕີມ ຄຳແນະນຳຂອງທ່ານຈະຊ່ວຍໃຫ້ຟອນນີ້ດີຂຶ້ນ.
+> ຟອນນີ້ຍັງຢູ່ໃນລຸ້ນທົດລອງ ໂດຍສ້າງຈາກຟອນ Noto ດ້ວຍການຈຳລອງລາຍເສັ້ນປາກກາ ຫຼື ພູ່ກັນ ຕົວອັກສອນບາງຕົວຈຶ່ງຍັງຕ້ອງປັບແຕ່ງເພີ່ມເຕີມ ຄຳແນະນຳຂອງທ່ານຈະຊ່ວຍໃຫ້ຟອນນີ້ດີຂຶ້ນ.
 
 1. ດາວໂຫຼດໄຟລ໌ zip ຈາກລຸ້ນຫຼ້າສຸດ.
 2. ແຕກໄຟລ໌ zip ແລ້ວເປີດໄຟລ໌ TTF.
